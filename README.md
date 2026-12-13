@@ -1,9 +1,17 @@
 # MacGyvBot
 
+MacGyvBot is a ROS 2 assistant that retrieves tools from drawers, hands them to a person and stores returned tools. It checks grasp and handover conditions and can resume interrupted tasks.
+
 MacGyvBot은 음성 또는 operator GUI 명령으로 공구를 가져오고 반납하는
 ROS 2 기반 로봇팔 어시스턴트입니다. Intel RealSense 카메라, YOLO/VLM
 perception, Doosan M0609 + MoveItPy, OnRobot RG2 그리퍼, 사용자 hand-tool
 grasp detection, PyQt GUI를 하나의 데모 파이프라인으로 묶습니다.
+
+| [![조작 화면과 로봇 동작을 함께 보여 주는 영상](https://i.ytimg.com/vi/WUHt9IWR7y8/mqdefault.jpg)](https://www.youtube.com/watch?v=WUHt9IWR7y8) | [![작업대에서 공구를 전달하는 현장 시연 영상](https://i.ytimg.com/vi/I71bG4NdnH0/mqdefault.jpg)](https://www.youtube.com/watch?v=I71bG4NdnH0) |
+| :---: | :---: |
+| [▶ 조작 화면과 로봇 동작](https://www.youtube.com/watch?v=WUHt9IWR7y8) | [▶ 현장 시연](https://www.youtube.com/watch?v=I71bG4NdnH0) |
+
+[시스템 구성과 평가 결과](docs/demo.md)
 
 이 저장소 루트는 `colcon` workspace입니다. 실제 ROS 2 runtime 패키지는
 `src/` 아래에 있습니다.
